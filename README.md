@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!--
 **ibrahim-ahmed-da/ibrahim-ahmed-da** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,14 +15,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi there, I'm Ibrahim Ahmed 👋
+# Ibrahim Ahmed
 
-**Data & Operations Analyst** based in Riyadh, Saudi Arabia.  
-Information Systems graduate passionate about transforming raw data into clear, actionable business insights and building interactive dashboards that support data-driven decision-making.
+**Data & Operations Analyst**
+I passionate about transforming raw data into clear, actionable business insights and building interactive dashboards that support data-driven decision-making.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
@@ -37,7 +37,7 @@ Information Systems graduate passionate about transforming raw data into clear, 
 
 ---
 
-### 📌 Featured Projects
+### Featured Projects
 
 | Project | Tools | Description | Link |
 | :--- | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ Information Systems graduate passionate about transforming raw data into clear, 
 
 ---
 
-### 📜 Certifications
+### Certifications
 
 - **Microsoft Power BI Data Analyst Professional Certificate** – Microsoft
 - **IBM Data Analyst Professional Certificate** – IBM *(In Progress)*
@@ -58,8 +58,7 @@ Information Systems graduate passionate about transforming raw data into clear, 
 
 ---
 
-### 📫 Connect with Me
+### Connect with Me
 
 - **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_URL](https://www.linkedin.com/in/YOUR_LINKEDIN_URL)
 - **Email:** [ibrahimsr12300@gmail.com](mailto:ibrahimsr12300@gmail.com)
-- **Location:** Riyadh, Saudi Arabia
