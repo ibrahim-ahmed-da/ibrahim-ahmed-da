@@ -45,7 +45,6 @@ I passionate about transforming raw data into clear, actionable business insight
 | **Sales & Revenue Analysis** | SQL | Analyzed 100K+ sales transactions using CTEs and Window Functions to uncover top products and monthly revenue growth. | [View Project](#) |
 | **Business Performance Tracker** | Excel, Power BI | Automated KPI reporting and performance tracking to streamline operational decision-making. | [View Project](#) |
 
-*(Replace the `#` links above with your actual repository URLs once uploaded)*
 
 ---
 
