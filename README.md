@@ -51,8 +51,8 @@ I passionate about transforming raw data into clear, actionable business insight
 ### Certifications
 
 - **Microsoft Power BI Data Analyst Professional Certificate** – Microsoft
-- **IBM Data Analyst Professional Certificate** – IBM *(In Progress)*
-- **Excel Skills for Business: Advanced** – Macquarie University (Coursera)
+- **IBM Data Analyst Professional Certificate** – IBM
+- **Excel Skills for Business: Advanced** – Macquarie University
 - **SQL (Advanced)** – HackerRank
 
 ---
