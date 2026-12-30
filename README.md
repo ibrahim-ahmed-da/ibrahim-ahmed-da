@@ -59,5 +59,5 @@ I passionate about transforming raw data into clear, actionable business insight
 
 ### Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_URL](https://www.linkedin.com/in/YOUR_LINKEDIN_URL)
+- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN_URL](www.linkedin.com/in/ibrahim-ahmed-dataops)
 - **Email:** [ibrahimsr12300@gmail.com](mailto:ibrahimsr12300@gmail.com)
