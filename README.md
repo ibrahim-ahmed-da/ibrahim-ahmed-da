@@ -4,6 +4,16 @@
 **Data & Operations Analyst**
 I passionate about transforming raw data into clear, actionable business insights and building interactive dashboards that support data-driven decision-making.
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/ibrahim-ahmed-dataops" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="32" height="32" alt="LinkedIn" />
+  </a>
+  
+  <a href="mailto:ibrahimsr12300@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="32" height="32" alt="Email" />
+  </a>
+</p>
+
 ---
 
 ### Tech Stack & Tools
@@ -39,9 +49,3 @@ I passionate about transforming raw data into clear, actionable business insight
 - **Excel Skills for Business: Advanced** – Macquarie University
 - **SQL (Advanced)** – HackerRank
 
----
-
-### Connect with Me
-
-- **LinkedIn:** [linkedin.com/in/ibrahim-ahmed-dataops](https://linkedin.com/in/ibrahim-ahmed-dataops)
-- **Email:** [ibrahimsr12300@gmail.com](mailto:ibrahimsr12300@gmail.com)
